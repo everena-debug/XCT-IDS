@@ -83,3 +83,25 @@ If you use this code, please cite the paper (citation details will be added afte
 ## License
 
 MIT License. See `LICENSE`.
+
+
+
+
+## Second-round revision (IJIES Paper ID 20267754)
+
+- Notebook: `xct_ids_v3_round2.ipynb`, which runs the unchanged v2 pipeline (cells 1–10)
+  plus the second-round experiments (cells R0–R14). Attach the saved output of the v2
+  notebook as input so that the cached TVAE pools and trained models are reused.
+- Outputs: release **v2.0**, file `xct_ids_v3_full.zip`.
+- Corrected results table: `results_round2_fixed.csv`.
+
+Experiments added: exact row keys and overlap audit with dataset SHA-256 checksums,
+grouped-split sensitivity, TVAE confidence-only and SHAP-only filters, separately
+trained binary and ten-class models, TTL/window ablation, reproduced IDS-MTran,
+TabDDPM-style diffusion comparator, real-versus-real reference levels, explanation
+checks of the final model (k = 1, 3, 5, 10, correlation-preserving control,
+per-class stability), and validation-selected operating points.
+
+Dataset preparation: attach the UNSW-NB15 partitioned CSVs
+(UNSW_NB15_training-set.csv, UNSW_NB15_testing-set.csv) as a Kaggle dataset;
+the notebook detects the files and their swapped names automatically.
